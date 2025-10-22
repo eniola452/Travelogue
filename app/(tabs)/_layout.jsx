@@ -18,7 +18,12 @@ export default function TabsLayout() {
       <Tabs.Screen name="feed/index"    options={{ title: 'Home',    tabBarIcon: p => <Ionicons name="home-outline" {...p} /> }} />
       <Tabs.Screen name="explore/index" options={{ title: 'Explore', tabBarIcon: p => <Ionicons name="search-outline" {...p} /> }} />
       <Tabs.Screen name="create/index"  options={{ title: 'Create',  tabBarIcon: p => <Ionicons name="add-circle-outline" {...p} /> }} />
-      <Tabs.Screen name="profile/index" options={{ title: 'Profile', tabBarIcon: p => <Ionicons name="person-outline" {...p} /> }} />
+      {/* <Tabs.Screen name="profile/index" options={{ title: 'Profile', tabBarIcon: p => <Ionicons name="person-outline" {...p} /> }} /> */}
+<Tabs.Screen   name="profile/index"   options={{     title: 'Profile',     tabBarIcon: ({ color, size }) => (
+      <Ionicons name="person-circle-outline" size={size} color={color} />
+    )
+  }} 
+/>
     </Tabs>
   );
 }

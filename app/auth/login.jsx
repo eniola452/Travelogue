@@ -80,4 +80,5 @@ const styles = StyleSheet.create({
   input: { height: 50, borderWidth: 1, borderRadius: R, paddingHorizontal: 14 },
   primary: { height: 52, borderRadius: R, borderWidth: 1, alignItems: 'center', justifyContent: 'center' },
   primaryText: { fontWeight: '700', fontSize: 16 },
+  
 });
